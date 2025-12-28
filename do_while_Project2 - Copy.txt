@@ -1,0 +1,323 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Security.Cryptography;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace All_types_programs
+{
+    internal class Project_do_while
+    {
+        int q;
+        double amt, dis, bill, disamt, tbill, cost = 0;
+        int b;
+        int c;
+        string ch = "no";
+        public void Switch_Project()
+        {
+
+            do
+            {
+                Console.WriteLine("\n" + "Welcome to our FLACK PICKELS (Veg / Non - Veg) menu" + "\n" + " " + "\n" +
+                "1.Non-Veg Pickles (Acar Non-Vegetarian)" + "\n" +
+                "2.Veg Pickles (Achar Nabati)");
+                Console.WriteLine();
+                Console.Write("Enter your choice :");
+                int a = Convert.ToInt32(Console.ReadLine());
+
+                switch (a)
+                {
+                    case 1:
+                        Console.WriteLine(" " + "\n" +
+                            "Non-Veg Pickles (Acar Non-Vegetarian) --Menu..." +
+                            "\n" + " " + "\n"
+                            + "1.Chicken Bone Pickle - 350" + "\n" +
+                            "2.Chicken Boneless Pickles - 430" + "\n" +
+                            "3.Regular Prawns Pickle - 580" + "\n" +
+                            "4.Tokku Chicken Pickle - 550" + "\n" +
+                            "5.Gongura Prawns Pickle - 650" + "\n" +
+                            "6.Gongura Chicken Pickle - 350" + "\n" +
+                            "7.Mango Prawns Pickle - 350" + "\n" +
+                            "8.Mutton Pickle - 350" + "\n" +
+                            " ");
+                        Console.Write("Enter your choice :");
+                        b = Convert.ToInt32(Console.ReadLine());
+                        switch (b)
+                        {
+                            case 1:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 350;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Chicken Bone Pickle"
+                                    + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 2:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 430;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Chicken Boneless Pickles "
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 3:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 580;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Regular Prawns Pickle "
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 4:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 550;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Tokku Chicken Pickle "
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 5:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 650;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Gongura Prawns Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 6:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 350;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Gongura Chicken Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 7:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 350;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Mango Prawns Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 8:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 580;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Mutton Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            default:
+
+                                Console.WriteLine("Sorry...Invalid choice");
+                                break;
+
+                        }
+                        Console.WriteLine();
+                        break;
+
+                    case 2:
+                        Console.WriteLine(" " + "\n"
+                            + "Veg Pickles (Acar Vegetarian) --Menu..." + "\n"
+                            + " " + "\n"
+                            + "1.Mango Pickle (Avakaya) – 180" + "\n" +
+                            "2.Lemon Pickle – 150" + "\n" +
+                            "3.Mixed Vegetable Pickle – 160" + "\n" +
+                            "4.Green Chilli Pickle – 170" + "\n" +
+                            "5.Ginger Pickle – 140" + "\n" +
+                            "6.Amla Pickle – 150" + "\n" +
+                            "7.Tomato Pickle – 160" + "\n"
+                            + " ");
+                        Console.Write("Enter your choice :");
+                        c = Convert.ToInt32(Console.ReadLine());
+                        switch (c)
+                        {
+                            case 1:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 180;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Mango Pickle (Avakaya)"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 2:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 150;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Lemon Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 3:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 160;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Mixed Vegetable Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+                            case 4:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 170;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Green Chilli Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+                            case 5:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 140;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Ginger Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+                            case 6:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 150;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Amla Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            case 7:
+                                Console.Write("Enter Quaninty :");
+                                q = Convert.ToInt32(Console.ReadLine());
+                                cost = 160;
+                                amt = cost * q;
+                                bill += amt;
+                                Console.WriteLine("Item Name : Tomato Pickle"
+                                   + "\n" + "Cost: " + cost
+                                    + "\n" + "Quaninty: " + q
+                                    + "\n" + "Bill Amount is: " + amt);
+                                break;
+
+                            default:
+                                Console.WriteLine("Sorry...Invalid choice");
+                                break;
+
+                        }
+                        Console.WriteLine();
+                        break;
+
+                    default:
+                        Console.WriteLine("Sorry...Invalid choice");
+                        return;
+                }
+                if (b > 0 && b < 9 || c > 0 && c < 8)
+                {
+                    Console.WriteLine("Do you need to order anything sir/madam : yes / no");
+                    Console.Write("Answer: ");
+                    ch = Console.ReadLine();
+                }
+
+            } while (ch == "yes");
+
+            double Cgst = bill * 2.5 / 100;
+            double Sgst = bill * 2.5 / 100;
+            int Tip = 20;
+            int Don = 5;
+            int Ins = 2;
+            double tbill = bill + Cgst + Sgst + Tip + Don + Ins;
+
+            if (bill > 1000)
+            {
+                dis = 30;
+                disamt = bill * dis / 100;
+                double Finalbill = tbill - disamt;
+                Console.Write(
+                      "Total bill is        : " + bill + "\n"
+                      + "CGST(2.5%) is        : " + Cgst + "\n"
+                      + "SGST(2.5%) is        : " + Sgst + "\n"
+                      + "Tip                  : " + Tip + "\n"
+                      + "Donation is          : " + Don + "\n"
+                      + "Insurance            : " + Ins + "\n"
+                      + "Discount             : " + dis + "%" + "\n"
+                      + "ActualBill amount    : " + tbill + "\n"
+                      + "Final bill amount is : " + Finalbill);
+            }
+            else if (amt < 600)
+            {
+                disamt = bill * dis / 100;
+                double Finalbill = tbill - disamt;
+                Console.Write(
+                      "Total bill is        : " + bill + "\n"
+                      + "CGST(2.5%) is        : " + Cgst + "\n"
+                      + "SGST(2.5%) is        : " + Sgst + "\n"
+                      + "Tip                  : " + Tip + "\n"
+                      + "Donation is          : " + Don + "\n"
+                      + "Insurance            : " + Ins + "\n"
+                      + "Discount             : " + dis + "%" + "\n"
+                      + "Actual Bill amount   : " + tbill + "\n"
+                      + "Final bill amount is : " + Finalbill);
+            }
+            else
+            {
+                Console.WriteLine("Sorry...Invalid choice");
+            }
+
+        }
+
+        public static void Main(string[] args)
+        {
+            Project_do_while ps = new Project_do_while();
+            ps.Switch_Project();
+        }
+    }
+}
+
